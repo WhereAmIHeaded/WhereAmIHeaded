@@ -30,8 +30,13 @@ I’m a Computer Science undergraduate at **Stevens Institute of Technology**, g
 
 ## 🚀 Projects
 
-### [Xiao An | Pomodoro Timer](https://github.com/WhereAmIHeaded/xiao-an-pomodoro)
-A Pomodoro timer and study tracker I built for my own daily use. I continuously iterate on its features and workflows based on how I actually study, combining a Java/Spring Boot backend with a Codex-assisted React frontend. The local development version includes timer controls, task management, calendar history, JWT authentication, and CSRF protection. See the repository README for the currently published scope.
+### [Xiao An | Study Timer & Task Tracker](https://github.com/WhereAmIHeaded/xiao-an-pomodoro)
+A full-stack study tracker with a browser-based focus timer, per-task time tracking, and a calendar of completed sessions.
+
+**Stack:** Java · Spring Boot · Spring Data JPA · MySQL · React · TypeScript  
+**Security:** Spring Security · JWT authentication · CSRF protection · per-user data access
+
+*Full-stack version in local development.*
 
 ### [Job Portal Backend](https://github.com/WhereAmIHeaded/job-portal)
 Spring Boot project exploring company/job data, contact us feature APIs, database-backed registration and login, BCrypt, JWT, and CSRF protection.
