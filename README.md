@@ -36,7 +36,7 @@ A full-stack study tracker with a browser-based focus timer, per-task time track
 **Stack:** Java · Spring Boot · Spring Data JPA · MySQL · React · TypeScript  
 **Security:** Spring Security · JWT authentication · CSRF protection · per-user data access
 
-*Full-stack version in local development.*
+Source code and local setup instructions are available in the repository.
 
 ### [Job Portal Backend](https://github.com/WhereAmIHeaded/job-portal)
 Spring Boot project exploring company/job data, contact us feature APIs, database-backed registration and login, BCrypt, JWT, and CSRF protection.
